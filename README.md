@@ -1,7 +1,7 @@
 Nguyễn Đức Hùng MSV 24810310423
 
 
-# Bài tập WinForms (C#, .NET 8)
+# Bài tập
 
 Mở file `WinForms_BaiTap.sln` bằng **Visual Studio 2022** (đảm bảo đã cài workload **.NET desktop development**). Sau khi mở Solution, chọn project cần thực hiện, nhấn chuột phải vào project và chọn **Set as Startup Project**, sau đó nhấn F5 để chạy chương trình.
 
